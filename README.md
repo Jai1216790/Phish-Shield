@@ -84,7 +84,7 @@ What You Need First
 
 Step 1: Download the Project
 ```bash
-git clone [https://github.com/Jai1216790/PhishShield.git](https://github.com/Jai1216790/PhishShield.git)
+git clone [https://github.com/Jai1216790/Phish-Shield.git](https://github.com/Jai1216790/Phish-Shield.git)
 cd PhishShield
 ```
 *(Update the repository URL above if you name the repository differently on GitHub.)*
