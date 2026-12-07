@@ -66,7 +66,7 @@ PhishShield/
 
 ### 3. What Does It Look Like in Action?
 
-> Live Video Demo: [Watch phishing & smishing detection in action, plus live email and SMS testing via webhooks on LinkedIn](https://www.linkedin.com/posts/your-post-url-here)
+> Live Video Demo: [Watch phishing & smishing detection in action, plus live email and SMS testing via webhooks on LinkedIn](https://lnkd.in/p/d-6CPjYB)
 
 What you will see in the demo:
 - Launching the FastAPI backend and analyst dashboard with `run_app.py`.
