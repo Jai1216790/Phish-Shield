@@ -1,4 +1,4 @@
-# PhishShield
+# Phish Shield
 
 ### 1. What Is This?
 PhishShield is a real-time email phishing and SMS smishing detection platform built with Python, FastAPI, and SQLite.
